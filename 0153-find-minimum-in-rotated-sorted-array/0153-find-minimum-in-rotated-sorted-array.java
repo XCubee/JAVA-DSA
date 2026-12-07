@@ -5,18 +5,16 @@ class Solution {
         int right = n - 1;
 
         while (left < right) {
-            int guess = left + (right - left) / 2;
+            int mid = left+(right-left)/2;
 
-            
-            if (nums[guess] > nums[n - 1]) {
-                left = guess + 1;
+            if(nums[mid]>nums[right]){
+                left=left+1;
+            }
+            else{
+                right=mid;
             }
             
-            else {
-                right = guess;
-            }
-        }
-
-        return nums[left];
     }
+    return nums[left];
+}
 }
