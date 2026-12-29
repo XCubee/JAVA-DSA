@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/XCubee/JAVA-DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/XCubee/JAVA-DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/XCubee/JAVA-DSA/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/XCubee/JAVA-DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/XCubee/JAVA-DSA/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/XCubee/JAVA-DSA/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/XCubee/JAVA-DSA/tree/master/0410-split-array-largest-sum) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/XCubee/JAVA-DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/XCubee/JAVA-DSA/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/XCubee/JAVA-DSA/tree/master/0057-insert-interval) |
+| [0064-minimum-path-sum](https://github.com/XCubee/JAVA-DSA/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/XCubee/JAVA-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/XCubee/JAVA-DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/XCubee/JAVA-DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -415,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/XCubee/JAVA-DSA/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/XCubee/JAVA-DSA/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/XCubee/JAVA-DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/XCubee/JAVA-DSA/tree/master/0240-search-a-2d-matrix-ii) |
