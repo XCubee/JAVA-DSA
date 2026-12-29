@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/XCubee/JAVA-DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/XCubee/JAVA-DSA/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/XCubee/JAVA-DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/XCubee/JAVA-DSA/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/XCubee/JAVA-DSA/tree/master/0392-is-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/XCubee/JAVA-DSA/tree/master/0410-split-array-largest-sum) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/XCubee/JAVA-DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/XCubee/JAVA-DSA/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/XCubee/JAVA-DSA/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/XCubee/JAVA-DSA/tree/master/0319-bulb-switcher) |
@@ -541,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/XCubee/JAVA-DSA/tree/master/0062-unique-paths) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/XCubee/JAVA-DSA/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 ## Game Theory
 |  |
